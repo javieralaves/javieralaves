@@ -1,19 +1,24 @@
-# 👋 Hi, I’m Javi  
+# Hi, I'm Javi
 
-I’m Javi — a designer, developer, and writer. For over a decade I’ve been turning frontier technologies into products people trust and use.  
+I design and build software in Madrid. For more than a decade I've worked on technology while it was still new, and tried to make it feel trustworthy: a robot that teaches kids to code, DAOs, onchain finance, and now AI-native personal software.
 
-At **Plume**, I led design for onchain financial observability — making institutional-grade assets and operations transparent and computationally verifiable.  
-My work helped Plume:  
-- Launch mainnet  
-- Scale into the largest RWA chain with **~$1B TVL** and **500K+ daily transactions** sustained for months  
-- Build trust surfaces that capital allocators increasingly rely on  
+### Now
 
-Previously:  
-- **Founding Designer at Voicepal** → took the product from 0 → 10K users in under six months and secured a spot in the **OpenAI Startup Program**  
-- **Coleap** → led design across product and brand, supporting growth from 0 → €1M+ ARR in a year  
-- **Bettermode** → owned enterprise product design, contributing to a **5× increase in user base** and **2× ARR growth** into the millions  
-- **Aragon** → helped pioneer DAO tooling, designing apps and templates that remain widely used in the web3 ecosystem  
+- **[Superfocus](https://superfocus.me)**: software that helps people decide what matters, protect time for it and follow through. I'm a Design Partner at Sparkle, the studio behind it.
+- **[Capacity Labs](https://capacitylabs.design)**: my independent research, design and software studio. Our current focus is housing in Madrid.
+
+### Open on GitHub
+
+- **[Mercado Dieciséis](https://github.com/javieralaves/mercado-dieciseis)**: finds trades between three or more AI agents that no two could close alone. Built with two teammates at Claude Hackathon Madrid.
+- **[How I Use Superfocus](https://github.com/javieralaves/javi-superfocus-howto)**: my personal guide to planning with it, including with AI assistants. [Read it here](https://howtosf.vercel.app).
+- **[Lanes](https://github.com/javieralaves/lanes)**: cook along to a recipe like it's a song. A small playable demo.
+
+Most of what I'm building right now is in private repos.
+
+### Before
+
+Staff Designer at Plume, Founding Designer at VoicePal, and product design at Coleap, Tribe (now Bettermode) and Aragon. [The whole decade](https://javieralaves.vercel.app/work)
 
 ---
 
-📍 **Based in Madrid**, often traveling — happiest with a cold brew, a museum, or a long walk in a new city.  
+I design in code more than in mockups. Away from the screen: running, coffee, furniture sketches and too much Formula 1.
